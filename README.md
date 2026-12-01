@@ -1,5 +1,11 @@
 # bpm-lock
 
+> **Archived.** bpm-lock now lives on as `awb bpm-lock` in
+> [audio-workbench](https://github.com/mdbtq/audio-workbench), with its full
+> history and its release tags prefixed with the tool name (`bpm-lock-v…`). See
+> [docs/bpm-lock.md](https://github.com/mdbtq/audio-workbench/blob/main/docs/bpm-lock.md).
+> Uninstall this tool before installing audio-workbench: both install `bpm-lock`.
+
 Locks pre-rendered music to a fixed tempo. It detects every beat, builds a
 source→target time map onto a uniform grid, and time-stretches each beat
 interval to fit — pitch unchanged. Optionally it keeps intentional tempo
